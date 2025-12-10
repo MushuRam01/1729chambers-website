@@ -1,0 +1,212 @@
+{% extends "base.html" %}
+
+{% block title %}About Us - 1729 Chambers{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Main Content Area -->
+<section class="py-20 section-white">
+    <div class="container mx-auto px-6">
+        
+        <!-- Hero Section -->
+        <div class="text-center mb-16">
+            <h1 class="text-5xl font-bold mb-6 fade-in-up" style="color: #24324b;">
+                About 1729 Chambers
+            </h1>
+            <div class="w-32 h-1 mx-auto mb-8 bg-accent animate-line"></div>
+            <p class="text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto fade-in-up delay-1">
+                Where others see ordinary numbers, we discover extraordinary meaning. 
+                Like Ramanujan finding profound beauty in what Hardy thought mundane, we see what others miss.
+            </p>
+        </div>
+
+        <!-- Philosophy Section -->
+        <div class="mb-20">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in-left">
+                        <h2 class="text-3xl font-semibold mb-6" style="color: #24324b;">Our Philosophy</h2>
+                        <div class="space-y-4 text-gray-700 leading-relaxed">
+                            <p>
+                                In 1918, mathematician G.H. Hardy visited his colleague Srinivasa Ramanujan in hospital. 
+                                Hardy mentioned that he had arrived in taxi number 1729, calling it "a rather dull number."
+                            </p>
+                            <p>
+                                Ramanujan immediately replied, "No, it is a very interesting number; it is the smallest 
+                                number expressible as the sum of two cubes in two different ways."
+                            </p>
+                            <p class="font-medium" style="color: #b77f58;">
+                                This moment perfectly captures our approach to law: where others see the ordinary, 
+                                we discover the extraordinary. We find the hidden connections, the overlooked opportunities, 
+                                and the profound solutions that make all the difference.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="fade-in-right">
+                        <div class="bg-gray-50 p-8 rounded-lg">
+                            <div class="text-center mb-6">
+                                <div class="text-6xl font-bold mb-2" style="color: #b77f58;">1729</div>
+                                <p class="text-gray-600">The Hardy-Ramanujan Number</p>
+                            </div>
+                            <div class="space-y-3 text-sm text-gray-600">
+                                <div class="flex justify-between">
+                                    <span>1³ + 12³ =</span>
+                                    <span class="font-mono">1 + 1728 = 1729</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>9³ + 10³ =</span>
+                                    <span class="font-mono">729 + 1000 = 1729</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Story Timeline -->
+        <div class="mb-20">
+            <h2 class="text-3xl font-semibold text-center mb-12" style="color: #24324b;">Our Journey</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline-container relative">
+                    <!-- Timeline Line -->
+                    <div class="timeline-line absolute left-8 top-0 bottom-0 w-0.5" style="background-color: #b77f58;"></div>
+                    
+                    <!-- Timeline Items -->
+                    <div class="timeline-item relative pl-20 pb-12 fade-in-timeline" data-delay="0">
+                        <div class="timeline-marker absolute left-6 w-4 h-4 rounded-full border-4 border-white" style="background-color: #b77f58; box-shadow: 0 0 0 3px #24324b;"></div>
+                        <div class="card p-6">
+                            <h3 class="text-xl font-semibold mb-2" style="color: #24324b;">2019 - Collaborative Beginnings</h3>
+                            <p class="text-gray-600">
+                                Our partners began their collaborative journey, working together and building the foundation 
+                                of shared expertise and complementary skills that would define our approach to legal practice.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item relative pl-20 pb-12 fade-in-timeline" data-delay="200">
+                        <div class="timeline-marker absolute left-6 w-4 h-4 rounded-full border-4 border-white" style="background-color: #b77f58; box-shadow: 0 0 0 3px #24324b;"></div>
+                        <div class="card p-6">
+                            <h3 class="text-xl font-semibold mb-2" style="color: #24324b;">2023 - Gaining Traction</h3>
+                            <p class="text-gray-600">
+                                Our collaborative work and efforts gained significant traction, with our unique approach 
+                                to legal challenges gaining recognition and establishing our reputation for innovative solutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item relative pl-20 pb-12 fade-in-timeline" data-delay="400">
+                        <div class="timeline-marker absolute left-6 w-4 h-4 rounded-full border-4 border-white" style="background-color: #b77f58; box-shadow: 0 0 0 3px #24324b;"></div>
+                        <div class="card p-6">
+                            <h3 class="text-xl font-semibold mb-2" style="color: #24324b;">2025 - 1729 Chambers Founded</h3>
+                            <p class="text-gray-600">
+                                The partners took the decisive step to build their own firm, establishing 1729 Chambers 
+                                as the embodiment of their shared vision and collaborative expertise.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item relative pl-20 fade-in-timeline" data-delay="600">
+                        <div class="timeline-marker absolute left-6 w-4 h-4 rounded-full border-4 border-white" style="background-color: #b77f58; box-shadow: 0 0 0 3px #24324b;"></div>
+                        <div class="card p-6">
+                            <h3 class="text-xl font-semibold mb-2" style="color: #24324b;">Today - Holistic & Data-Driven</h3>
+                            <p class="text-gray-600">
+                                Our practice is distinguished by a comprehensive approach that integrates empirical analysis 
+                                with strategic legal counsel. We employ sophisticated methodologies to identify nuanced opportunities 
+                                and develop innovative solutions that address the full spectrum of our clients' legal requirements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Values -->
+        <div class="mb-20">
+            <h2 class="text-3xl font-semibold text-center mb-12" style="color: #24324b;">Our Core Values</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center fade-in-up" data-delay="0">
+                    <div class="w-16 h-16 mx-auto mb-6 rounded-full flex items-center justify-center" style="background-color: #b77f58;">
+                        <i class="fas fa-eye text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4" style="color: #24324b;">Insight</h3>
+                    <p class="text-gray-600">
+                        We see patterns and possibilities that others overlook, finding elegant solutions 
+                        to complex legal challenges.
+                    </p>
+                </div>
+                
+                <div class="text-center fade-in-up" data-delay="200">
+                    <div class="w-16 h-16 mx-auto mb-6 rounded-full flex items-center justify-center" style="background-color: #b77f58;">
+                        <i class="fas fa-lightbulb text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4" style="color: #24324b;">Innovation</h3>
+                    <p class="text-gray-600">
+                        Like Ramanujan's mathematical breakthroughs, we approach each case with 
+                        fresh perspective and creative problem-solving.
+                    </p>
+                </div>
+                
+                <div class="text-center fade-in-up" data-delay="400">
+                    <div class="w-16 h-16 mx-auto mb-6 rounded-full flex items-center justify-center" style="background-color: #b77f58;">
+                        <i class="fas fa-shield-alt text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4" style="color: #24324b;">Integrity</h3>
+                    <p class="text-gray-600">
+                        We maintain the highest ethical standards while pursuing innovative solutions 
+                        for our clients' most challenging legal needs.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="mb-20 section-bg-light py-16 -mx-6 px-6 rounded-lg">
+            <div class="grid md:grid-cols-4 gap-8 text-center text-white">
+                <div class="fade-in-up" data-delay="0">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="15">5+</div>
+                    <p class="text-gray-300">Years of Excellence</p>
+                </div>
+                <div class="fade-in-up" data-delay="100">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="250">300+</div>
+                    <p class="text-gray-300">Successful Cases</p>
+                </div>
+                <div class="fade-in-up" data-delay="200">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="50">6</div>
+                    <p class="text-gray-300">Expert Attorneys</p>
+                </div>
+                <div class="fade-in-up" data-delay="300">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="500">375+</div>
+                    <p class="text-gray-300">Satisfied Clients</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="text-center">
+            <h2 class="text-3xl font-semibold mb-6" style="color: #24324b;">Ready to Discover What Others Miss?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Let us apply our unique perspective to your legal challenges and uncover 
+                the extraordinary solutions that make all the difference.
+            </p>
+            <div class="space-x-4">
+                <a href="/contact" class="btn-primary inline-block">Get In Touch</a>
+                <a href="/portfolio" class="inline-block px-8 py-4 border-2 font-semibold rounded-full transition-colors duration-300 hover:bg-gray-50" 
+                   style="border-color: #24324b; color: #24324b;">
+                    View Our Work
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+    {# Link to page-specific JavaScript if needed #}
+    <script src="{{ url_for('static', filename='js/about.js') }}"></script>
+{% endblock %}
